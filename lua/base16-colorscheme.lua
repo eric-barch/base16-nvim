@@ -1075,6 +1075,26 @@ function M.setup(colors, config)
 		hi.DapUIStepOutNC = { guifg = M.colors.base0D, ctermfg = M.colors.cterm0D }
 	end
 
+	-- render-markdown
+	hi["@markup.heading.1.markdown"] = { guifg = M.colors.base08, ctermfg = M.colors.cterm08 }
+	hi["@markup.heading.2.markdown"] = { guifg = M.colors.base09, ctermfg = M.colors.cterm09 }
+	hi["@markup.heading.3.markdown"] = { guifg = M.colors.base0A, ctermfg = M.colors.cterm0A }
+	hi["@markup.heading.4.markdown"] = { guifg = M.colors.base0B, ctermfg = M.colors.cterm0B }
+	hi["@markup.heading.5.markdown"] = { guifg = M.colors.base0D, ctermfg = M.colors.cterm0D }
+	hi["@markup.heading.6.markdown"] = { guifg = M.colors.base0E, ctermfg = M.colors.cterm0E }
+	hi.RenderMarkdownH1 = { guifg = M.colors.base08, ctermfg = M.colors.cterm08 }
+	hi.RenderMarkdownH2 = { guifg = M.colors.base09, ctermfg = M.colors.cterm09 }
+	hi.RenderMarkdownH3 = { guifg = M.colors.base0A, ctermfg = M.colors.cterm0A }
+	hi.RenderMarkdownH4 = { guifg = M.colors.base0B, ctermfg = M.colors.cterm0B }
+	hi.RenderMarkdownH5 = { guifg = M.colors.base0D, ctermfg = M.colors.cterm0D }
+	hi.RenderMarkdownH6 = { guifg = M.colors.base0E, ctermfg = M.colors.cterm0E }
+	hi.RenderMarkdownH1Bg = { guibg = M.colors.base01, ctermbg = M.colors.cterm01 }
+	hi.RenderMarkdownH2Bg = { guibg = M.colors.base01, ctermbg = M.colors.cterm01 }
+	hi.RenderMarkdownH3Bg = { guibg = M.colors.base01, ctermbg = M.colors.cterm01 }
+	hi.RenderMarkdownH4Bg = { guibg = M.colors.base01, ctermbg = M.colors.cterm01 }
+	hi.RenderMarkdownH5Bg = { guibg = M.colors.base01, ctermbg = M.colors.cterm01 }
+	hi.RenderMarkdownH6Bg = { guibg = M.colors.base01, ctermbg = M.colors.cterm01 }
+
 	vim.g.terminal_color_0 = M.colors.base00
 	vim.g.terminal_color_1 = M.colors.base08
 	vim.g.terminal_color_2 = M.colors.base0B
